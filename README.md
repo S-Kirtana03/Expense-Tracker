@@ -4,6 +4,7 @@ A simple multi-page web app to track daily expenses and savings.
 
 I built this project to practice HTML, CSS, and JavaScript.  
 The main goal was to create something I can actually use.
+I wrote the HTML/CSS myself and used AI assistance for the JavaScript logic, then worked through how it functions.
 
 ## Features
 
@@ -55,7 +56,7 @@ expense-tracker/
 ## Live Demo
 
 - Netlify: kirtana-expense-tracker.netlify.app
-
+- Github Pages : https://s-kirtana03.github.io/Expense-Tracker/
 ## Note
 
 This is a personal project. Data is stored only in the browser using localStorage.  
