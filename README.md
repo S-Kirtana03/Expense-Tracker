@@ -6,6 +6,16 @@ I built this project to practice HTML, CSS, and JavaScript.
 The main goal was to create something I can actually use.
 I wrote the HTML/CSS myself and used AI assistance for the JavaScript logic, then worked through how it functions.
 
+## Screenshots
+### Home
+![Home page](screenshots/home.png)
+### Expense
+![Expense page](screenshots/expense.png)
+### Savings
+![Savings page](screenshots/savings.png)
+### Balance
+![Balance page](screenshots/balance.png)
+
 ## Features
 
 - Add expenses with category, amount, date, and optional note
@@ -40,7 +50,6 @@ No installation or server needed.
 expense-tracker/
 │
 ├── index.html
-├── home.html
 ├── home.css
 ├── expense.html
 ├── expense.css
@@ -51,12 +60,18 @@ expense-tracker/
 ├── balance.html
 ├── balance.css
 ├── balance.js
+├── screenshots/ 
+|  ├── balance.png              
+|  ├── home.png             
+|  ├── savings.png  
+|  ├── expense.png
 └── README.md
 
 ## Live Demo
 
-- Netlify: kirtana-expense-tracker.netlify.app
+- Netlify: https://kirtana-expense-tracker.netlify.app
 - Github Pages : https://s-kirtana03.github.io/Expense-Tracker/
+
 ## Note
 
 This is a personal project. Data is stored only in the browser using localStorage.  
